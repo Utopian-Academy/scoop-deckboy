@@ -1,5 +1,5 @@
 {
-    "version": "0.99.432",
+    "version": "0.99.435",
     "description": "Free, open-source cue-based media playback and show control for live video",
     "homepage": "https://utopian-academy.github.io/Deckboy/",
     "license": "GPL-3.0-or-later",
@@ -9,9 +9,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Utopian-Academy/Deckboy/releases/download/v0.99.432/Deckboy-0.99.432-windows-x64.zip",
-            "hash": "59d83f84c3b2d3633898582b1a4ea0b4bdbee3a9c3ec4b94d81ce0f012705c81",
-            "extract_dir": "Deckboy-0.99.432-windows-x64"
+            "url": "https://github.com/Utopian-Academy/Deckboy/releases/download/v0.99.435/Deckboy-0.99.435-windows-x64.zip",
+            "hash": "26f47d8c0b2f886318505bb9d5571a370b8b426e48fbbc8c9991f621bbeec8bb",
+            "extract_dir": "Deckboy-0.99.435-windows-x64"
         }
     },
     "env_set": {
